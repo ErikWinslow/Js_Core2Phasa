@@ -180,3 +180,44 @@
 
 
 // Task 12
+// function pick (obj , keys) {
+//     let obj_arr = Object.entries(obj);
+
+//     let filtred_key = obj_arr.filter((el) => keys.includes(el[0])) ;
+
+//     let res =  Object.fromEntries(filtred_key) ;
+
+//     return res ; //
+// }
+
+// function omit (obj , keys) {
+//     let obj_arr = Object.entries(obj);
+
+//     let filtred_key = obj_arr.filter((el) => !keys.includes(el[0])) ;
+
+//     let res =  Object.fromEntries(filtred_key) ;
+
+//     return res ; //
+// }
+
+// const user = { name: "Ani", age: 20, password: "1234", city: "Yerevan" };
+// console.log(pick(user, ["name", "city"]));  // { name: 'Ani', city: 'Yerevan' }
+// console.log(omit(user, ["password"]));      // { name: 'Ani', age: 20, city: 'Yerevan' }
+// console.log(Object.keys(user).length);      // 4
+
+
+// Task 13
+
+// function invert(obj) {
+//     let obj_arr = Object.entries(obj) ;
+    
+//     let reverse_obj = obj_arr.map((el) => [el[1] , el[0]]) ;
+    
+//     let res = Object.fromEntries(reverse_obj)
+
+//     return res
+// }
+
+// console.log(invert({ a: "x", b: "y" }));      // { x: 'a', y: 'b' }
+// console.log(invert({ am: "Armenia", fr: "France" }));
+// // { Armenia: 'am', France: 'fr' }
